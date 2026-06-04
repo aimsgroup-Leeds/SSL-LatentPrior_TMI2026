@@ -28,3 +28,22 @@ We utilized three different datasets for our experiments on endoscopic depth and
   <pre><code>
   python evaluate_pose.py --eval_split endo_2 --load_weights_folder /tmp/endo/models/weights_29/ --eval_mono --data_path /
   </code></pre>
+
+
+
+## Citation
+
+If you use this code in your research, please cite:
+
+```bibtex
+@ARTICLE{ZiangXUTMI_2026,
+  author={Xu, Ziang and Li, Bin and Hu, Yang and Zhang, Chenyu and East, James and Ali, Sharib and Rittscher, Jens},
+  journal={IEEE Transactions on Medical Imaging}, 
+  title={Self-Supervised Monocular Depth and Pose Estimation for Endoscopy With Latent Priors}, 
+  year={2026},
+  volume={45},
+  number={6},
+  pages={3203-3215},
+  keywords={Pose estimation;Endoscopes;Depth measurement;Three-dimensional displays;Generators;Accuracy;Lesions;Image reconstruction;Colonoscopy;Cameras;Self-supervised learning;deep learning;endoscopy;monocular depth and pose estimation},
+  doi={10.1109/TMI.2026.3671423}}
+```
